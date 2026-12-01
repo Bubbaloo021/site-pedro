@@ -300,15 +300,9 @@ p { margin: 0 0 1em; }
   #menu a:not(.btn) { padding-block: 12px; }
 }
 
-/* Celular: Raquisa vira só uma marca d'água fraquinha no fundo do formulário */
+/* Raquisa: grande ao lado do formulário no computador; no celular, bem pequeno depois do formulário */
+.raquisa-mini { display: none; }
 @media (max-width: 760px) {
   .raquisa { display: none; }
-  .form { position: relative; isolation: isolate; overflow: hidden; }
-  .form::before {
-    content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-    background: var(--roxo);
-    -webkit-mask: url("../img/raquisa.png") center / 85% no-repeat;
-    mask: url("../img/raquisa.png") center / 85% no-repeat;
-    opacity: .09;
-  }
+  .raquisa.raquisa-mini { display: block; width: 44px; margin: 28px auto 0; }
 }
