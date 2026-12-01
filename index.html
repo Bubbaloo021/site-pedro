@@ -20,7 +20,14 @@
 
   <header class="topo">
     <div class="wrap topo-inner">
-      <a class="logo" href="#inicio" aria-label="Pedro Duarte, voltar ao início">pd<span>/</span></a>
+      <!-- Roleta de cassino no lugar da logo: os rolos giram e param, um por um, formando "BUBBA" -->
+      <div class="marca">
+        <div class="maquina">
+          <a class="slot" href="#inicio" data-slot="BUBBA" aria-label="Bubba, voltar ao início"></a>
+          <button class="alavanca" type="button" aria-label="Girar a roleta de novo" title="girar de novo"><span></span></button>
+        </div>
+        <p class="mono assinatura">Pedro Limeira</p>
+      </div>
       <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
         <span></span><span></span>
       </button>
@@ -37,14 +44,8 @@
   <main id="conteudo">
     <!-- ===== Início ===== -->
     <section class="hero wrap" id="inicio">
-      <!-- Roleta de cassino: os rolos giram e param, um por um, formando "BUBBA" -->
-      <div class="marca">
-        <div class="maquina">
-          <div class="slot" data-slot="BUBBA" role="img" aria-label="Bubba"></div>
-          <button class="alavanca" type="button" aria-label="Girar a roleta de novo" title="girar de novo"><span></span></button>
-        </div>
-        <p class="mono assinatura">Pedro Limeira</p>
-      </div>
+      <!-- Triângulos da logo de Osários, grandes, à direita da frase -->
+      <span class="triangulos" aria-hidden="true"></span>
 
       <p class="mono kicker"><span class="seta">❯</span> desenvolvimento web e automação · remoto, para todo o brasil</p>
       <h1>Site que traz cliente. <span class="destaque">Automação</span> que devolve o seu tempo.<span class="cursor" aria-hidden="true"></span></h1>

@@ -15,7 +15,8 @@ TECNOLOGIAS
 
 ESTRUTURA DA PÁGINA
 
-- Topo fixo com menu (vira botão no celular)
+- Topo fixo com a roleta de cassino que forma BUBBA (com Pedro Limeira embaixo) e o menu (vira botão no celular)
+- Triângulos da logo de Osários à direita da frase principal; símbolo de Raquisa em Começar um projeto
 - Apresentação com chamada para orçamento
 - Projetos em cards com estágio real (testado, em uso, demonstração) e janela de detalhes
 - Laboratório

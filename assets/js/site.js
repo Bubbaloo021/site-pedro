@@ -100,7 +100,10 @@
       const altura = faixa.firstChild.getBoundingClientRect().height; // altura de uma casa do rolo
       const fim = () => {
         rolo.classList.add("parou");
-        if (++parados === rolos.length) girando = false;
+        if (++parados === rolos.length) {
+          girando = false;
+          document.body.classList.add("bubba-ok"); // mostra os triângulos de Osários
+        }
       };
       if (calmo || !faixa.animate) {
         faixa.style.transform = `translateY(${-altura * total}px)`;
@@ -119,7 +122,7 @@
   // Começa a girar logo que a página abre
   setTimeout(girar, 300);
   alavanca.addEventListener("click", girar);
-  slot.addEventListener("click", girar);
+  slot.addEventListener("click", girar); // a roleta também leva de volta ao início (é um link)
 
   // Menu do celular
   const botao = document.querySelector(".menu-btn");
