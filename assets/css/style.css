@@ -73,8 +73,61 @@ p { margin: 0 0 1em; }
 #menu .btn { padding: 10px 16px; }
 .menu-btn { display: none; }
 
+/* ===== Roleta (BUBBA) ===== */
+.marca { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 10px; margin-bottom: 44px; }
+.maquina { display: flex; align-items: center; gap: 14px; }
+.slot {
+  --cel: clamp(54px, 11vw, 92px);
+  display: flex; gap: 8px; padding: 10px;
+  background: linear-gradient(180deg, #1e1636, #120d22);
+  border: 2px solid var(--roxo); border-radius: 14px;
+  box-shadow: 0 0 0 4px rgb(169 112 255 / 15%), 0 18px 50px -20px var(--roxo), inset 0 0 18px rgb(0 0 0 / 60%);
+}
+.reel {
+  position: relative; width: calc(var(--cel) * .78); height: var(--cel); overflow: hidden;
+  border-radius: 8px; background: linear-gradient(180deg, #0c0817 0%, #1a1430 50%, #0c0817 100%);
+  box-shadow: inset 0 0 0 1px var(--linha); /* contorno sem roubar altura do rolo */
+}
+/* sombra em cima e embaixo, como o vidro curvo da máquina */
+.reel::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 1;
+  background: linear-gradient(180deg, rgb(5 3 10 / 85%), transparent 30%, transparent 70%, rgb(5 3 10 / 85%));
+}
+.faixa-rolo { display: flex; flex-direction: column; will-change: transform; }
+.faixa-rolo span {
+  height: var(--cel); display: grid; place-items: center;
+  font: 700 calc(var(--cel) * .62) var(--sans); color: var(--texto);
+}
+.faixa-rolo span.simbolo { color: var(--suave); font-size: calc(var(--cel) * .5); }
+.reel.parou .faixa-rolo span:last-child { color: var(--roxo-claro); text-shadow: 0 0 18px var(--roxo); animation: acende .5s ease-out; }
+@keyframes acende { from { transform: scale(1.18); } to { transform: none; } }
+.alavanca {
+  width: 18px; height: calc(var(--cel, 80px) * 1.1); position: relative; background: none; border: 0; cursor: pointer; padding: 0;
+}
+.alavanca::before { content: ""; position: absolute; left: 7px; top: 14px; bottom: 0; width: 4px; border-radius: 2px; background: var(--linha); }
+.alavanca span {
+  position: absolute; left: 0; top: 0; width: 18px; height: 18px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, var(--roxo-claro), var(--roxo-forte));
+  box-shadow: 0 0 14px var(--roxo); transition: transform .25s;
+}
+.alavanca.puxada span { transform: translateY(calc(var(--cel, 80px) * .8)); }
+.maquina .alavanca { --cel: clamp(54px, 11vw, 92px); }
+.assinatura { color: var(--suave); letter-spacing: .22em; text-transform: uppercase; font-size: .78rem; margin: 0 0 0 12px; }
+
+/* ===== Símbolo de Raquisa ===== */
+.raquisa {
+  display: block; width: 74px; height: 74px; margin-bottom: 22px;
+  background: linear-gradient(135deg, var(--roxo-claro), var(--roxo-forte));
+  -webkit-mask: url("../img/raquisa.png") center / contain no-repeat;
+  mask: url("../img/raquisa.png") center / contain no-repeat;
+  filter: drop-shadow(0 0 14px rgb(169 112 255 / 55%));
+  animation: gira 40s linear infinite;
+}
+@keyframes gira { to { transform: rotate(360deg); } }
+#contato .secao-topo::before { display: none; }
+
 /* ===== Início ===== */
-.hero { padding: 110px 0 56px; }
+.hero { padding: 72px 0 56px; }
 .kicker { color: var(--roxo-claro); margin-bottom: 22px; }
 .hero h1 { font-size: clamp(2.4rem, 6.4vw, 4.6rem); font-weight: 700; max-width: 17ch; }
 .destaque { color: var(--roxo-claro); text-decoration: underline; text-decoration-color: var(--roxo); text-decoration-thickness: 3px; text-underline-offset: 10px; }
@@ -186,7 +239,7 @@ p { margin: 0 0 1em; }
 /* ===== Menos movimento ===== */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .cursor { animation: none; }
+  .cursor, .raquisa { animation: none; }
   .card, .btn { transition: none; }
   .card:hover { transform: none; }
 }

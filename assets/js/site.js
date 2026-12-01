@@ -56,6 +56,71 @@
     }
   };
 
+  // Roleta de cassino: cada rolo gira e para numa letra, da esquerda para a direita.
+  const slot = document.querySelector("[data-slot]");
+  const alavanca = document.querySelector(".alavanca");
+  const SIMBOLOS = ["7", "★", "♦", "♣", "♥", "♠", "$", "◆", "B", "U", "A", "D", "P"];
+  const calmo = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const letras = slot.dataset.slot.split("");
+  let girando = false;
+
+  function montarRolos() {
+    slot.replaceChildren(...letras.map((letra) => {
+      const rolo = document.createElement("div");
+      rolo.className = "reel";
+      const faixa = document.createElement("div");
+      faixa.className = "faixa-rolo";
+      // Antes de girar, o rolo já mostra a letra final (se algo falhar, "BUBBA" continua legível)
+      faixa.append(Object.assign(document.createElement("span"), { textContent: letra }));
+      rolo.append(faixa);
+      rolo.dataset.final = letra;
+      return rolo;
+    }));
+  }
+
+  function girar() {
+    if (girando) return;
+    girando = true;
+    alavanca.classList.add("puxada");
+    setTimeout(() => alavanca.classList.remove("puxada"), 350);
+    const rolos = [...slot.children];
+    let parados = 0;
+    rolos.forEach((rolo, i) => {
+      const faixa = rolo.firstChild;
+      rolo.classList.remove("parou");
+      // Uma faixa com símbolos aleatórios terminando na letra certa
+      const total = calmo ? 1 : 14 + i * 5;
+      const itens = [];
+      for (let k = 0; k < total; k++) {
+        const s = SIMBOLOS[Math.floor(Math.random() * SIMBOLOS.length)];
+        itens.push(Object.assign(document.createElement("span"), { textContent: s, className: /[A-Z0-9]/.test(s) ? "" : "simbolo" }));
+      }
+      itens.push(Object.assign(document.createElement("span"), { textContent: rolo.dataset.final }));
+      faixa.replaceChildren(...itens);
+      const altura = faixa.firstChild.getBoundingClientRect().height; // altura de uma casa do rolo
+      const fim = () => {
+        rolo.classList.add("parou");
+        if (++parados === rolos.length) girando = false;
+      };
+      if (calmo || !faixa.animate) {
+        faixa.style.transform = `translateY(${-altura * total}px)`;
+        fim();
+        return;
+      }
+      const anim = faixa.animate(
+        [{ transform: "translateY(0)" }, { transform: `translateY(${-altura * total}px)` }],
+        { duration: 1100 + i * 420, easing: "cubic-bezier(.2, .7, .25, 1.06)", fill: "forwards" }
+      );
+      anim.onfinish = fim;
+    });
+  }
+
+  montarRolos();
+  // Começa a girar logo que a página abre
+  setTimeout(girar, 300);
+  alavanca.addEventListener("click", girar);
+  slot.addEventListener("click", girar);
+
   // Menu do celular
   const botao = document.querySelector(".menu-btn");
   const menu = document.getElementById("menu");
