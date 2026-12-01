@@ -128,7 +128,9 @@ p { margin: 0 0 1em; }
 
 /* ===== Símbolo de Raquisa ===== */
 .raquisa {
-  display: block; width: clamp(180px, 22vw, 280px); aspect-ratio: 1; margin-top: 40px;
+  /* parado (sem animação), grande, embaixo dos links */
+  display: block; width: clamp(200px, 20vw, 270px); aspect-ratio: 1; margin: 64px 0 0 clamp(0px, 4vw, 60px);
+  animation: none;
   background: linear-gradient(135deg, var(--roxo-claro), var(--roxo-forte));
   -webkit-mask: url("../img/raquisa.png") center / contain no-repeat;
   mask: url("../img/raquisa.png") center / contain no-repeat;
