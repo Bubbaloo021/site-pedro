@@ -299,3 +299,16 @@ p { margin: 0 0 1em; }
   .contato-lista a { display: inline-block; padding: 8px 0; }
   #menu a:not(.btn) { padding-block: 12px; }
 }
+
+/* Celular: Raquisa vira só uma marca d'água fraquinha no fundo do formulário */
+@media (max-width: 760px) {
+  .raquisa { display: none; }
+  .form { position: relative; isolation: isolate; overflow: hidden; }
+  .form::before {
+    content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+    background: var(--roxo);
+    -webkit-mask: url("../img/raquisa.png") center / 85% no-repeat;
+    mask: url("../img/raquisa.png") center / 85% no-repeat;
+    opacity: .09;
+  }
+}
