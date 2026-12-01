@@ -288,7 +288,7 @@ p { margin: 0 0 1em; }
 
 /* Triângulos: em telas menores saem do lado e ficam em cima da frase */
 @media (max-width: 900px) {
-  .triangulos { position: static; display: block; width: min(62vw, 260px); margin: 0 0 28px; z-index: 0; }
+  .triangulos { position: static; display: block; width: min(62vw, 260px); margin: 0 auto 28px; z-index: 0; }
   .hero > .kicker, .hero > h1, .hero > .hero-texto { max-width: none; }
   .hero h1 { max-width: 17ch; }
 }
