@@ -46,11 +46,11 @@ VALIDAÇÃO
 Testado em navegador Chromium nas larguras de 800 px e 375 px, sem erros de JavaScript e sem
 rolagem horizontal. Testados: menu do celular, janela de detalhes, avisos de erro do formulário,
 envio com todos os campos e mensagem de agradecimento.
+Teste real em 01/12/2026: a mensagem enviada pelo formulário virou linha na Planilha Google (com tipo,
+mensagem, investimento e prazo na coluna Details) e chegou como e-mail "New lead" no Gmail.
 
 
 PENDÊNCIAS
 
-- Colocar em data-endpoint (index.html) o endereço do Apps Script para o formulário enviar de verdade.
-  Sem ele, o formulário funciona em modo de demonstração.
 - Revisar os preços da seção Preços.
 - Publicar (GitHub Pages ou outra hospedagem) quando o site estiver aprovado.

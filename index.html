@@ -191,8 +191,8 @@
           </ul>
         </div>
 
-        <!-- O formulário usa o lead-capture.js. Coloque em data-endpoint o endereço do Apps Script. -->
-        <form class="form" data-lead-form data-endpoint="" novalidate>
+        <!-- O formulário usa o lead-capture.js e envia para o Apps Script "Lead Capture" (planilha + e-mail). -->
+        <form class="form" data-lead-form data-endpoint="https://script.google.com/macros/s/AKfycbyPTqXHgst6QTmOzmIGc3CGeo1JfYllYMuEy3jB-be7D1QXMLbXIWYgeWimjdv6mwZrIQ/exec" novalidate>
           <div class="campo">
             <label for="name">nome *</label>
             <input id="name" name="name" autocomplete="name" required>
