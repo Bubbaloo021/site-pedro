@@ -44,10 +44,11 @@
     },
     links: {
       cat: "site de ilustrador · links e encomendas",
-      titulo: "Links do Ilustrador",
-      texto: "O meu site de ilustrador, que também serve de página de links para a bio do Instagram. Segue o livro de marca do Osários RPG: papel bege, nanquim, o sol de três pontas e as cores da paleta. Mostra o que eu desenho, os preços, os projetos e um espaço para apoiar o meu trabalho.",
+      titulo: "Limeira Ilustrador",
+      texto: "O meu site de ilustrador, que também serve de página de links para a bio do Instagram. Segue o livro de marca do Osários RPG: papel bege, nanquim, o sol de três pontas e as cores da paleta. Mostra o que eu desenho, os preços com exemplos, os projetos em que trabalhei e as minhas redes.",
       itens: [
         "Cada pacote de preço abre o WhatsApp com a mensagem do pedido já escrita",
+        "Projetos com a logo de cada um, levando à página oficial",
         "Mesma estrutura deste portfólio: topo com menu, preços em cards e passos numerados",
         "Ilustrações com o fundo transparente, para a tinta ficar direto no papel",
         "Feito para o celular primeiro, para usar na bio do Instagram"
