@@ -43,12 +43,12 @@
       obs: "Projeto de demonstração: marca, produtos e preços são fictícios."
     },
     links: {
-      cat: "página de links · estilo Linktree",
+      cat: "site de ilustrador · links e encomendas",
       titulo: "Links do Ilustrador",
-      texto: "A minha página de links de ilustrador, no lugar do Linktree. Segue o livro de marca do Osários RPG: papel bege, nanquim, o sol de três pontas e as cores da paleta. Tem dois caminhos: encomendar uma ilustração ou apoiar o meu trabalho.",
+      texto: "O meu site de ilustrador, que também serve de página de links para a bio do Instagram. Segue o livro de marca do Osários RPG: papel bege, nanquim, o sol de três pontas e as cores da paleta. Mostra o que eu desenho, os preços, os projetos e um espaço para apoiar o meu trabalho.",
       itens: [
         "Cada pacote de preço abre o WhatsApp com a mensagem do pedido já escrita",
-        "Seções que abrem e fecham com o elemento nativo do navegador",
+        "Mesma estrutura deste portfólio: topo com menu, preços em cards e passos numerados",
         "Ilustrações com o fundo transparente, para a tinta ficar direto no papel",
         "Feito para o celular primeiro, para usar na bio do Instagram"
       ],
