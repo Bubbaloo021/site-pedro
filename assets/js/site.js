@@ -42,6 +42,19 @@
       stack: "html · css · svg",
       obs: "Projeto de demonstração: marca, produtos e preços são fictícios."
     },
+    links: {
+      cat: "página de links · estilo Linktree",
+      titulo: "Links do Ilustrador",
+      texto: "A minha página de links de ilustrador, no lugar do Linktree. Segue o livro de marca do Osários RPG: papel bege, nanquim, o sol de três pontas e as cores da paleta. Tem dois caminhos: encomendar uma ilustração ou apoiar o meu trabalho.",
+      itens: [
+        "Cada pacote de preço abre o WhatsApp com a mensagem do pedido já escrita",
+        "Seções que abrem e fecham com o elemento nativo do navegador",
+        "Ilustrações com o fundo transparente, para a tinta ficar direto no papel",
+        "Feito para o celular primeiro, para usar na bio do Instagram"
+      ],
+      stack: "html · css · javascript · netlify",
+      obs: "No ar em links-ilustrador.netlify.app."
+    },
     clara: {
       cat: "landing page · conversão",
       titulo: "Clara Menezes Psicologia",
