@@ -19,7 +19,7 @@
     },
     robo: {
       cat: "produto próprio · automação em python",
-      titulo: "Robô de Vagas",
+      titulo: "Robô (agente) de Vagas",
       texto: "Um sistema em Python e Django que lê os e-mails de vagas de freelance, filtra pelo meu nicho, deixa um rascunho de proposta pronto num painel e avisa no Discord com o link exato de cada vaga.",
       itens: [
         "Lê o Gmail só para leitura, sem apagar nem mover nada",
