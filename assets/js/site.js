@@ -32,6 +32,21 @@
       stack: "next.js · typescript · gemini · supabase · vercel · pwa",
       obs: "No ar em estudoia.vercel.app. Código privado: mostro numa chamada."
     },
+    diario: {
+      cat: "sistema web · saúde + login + pdf",
+      titulo: "Diário de Cuidado",
+      texto: "Prontuário diário para casas de repouso (demonstração com uma casa fictícia). A equipe anota refeições, banho, sono, humor, pressão, fraldas e intercorrências de cada idoso, e cada anotação é carimbada pelo próprio banco com quem anotou e quando.",
+      itens: [
+        "Painel com as fotos dos residentes e o progresso de cada turno (manhã, tarde e noite)",
+        "Ficha rápida para celular com \"Salvar e ir para o próximo\", busca e quadro de intercorrências do dia",
+        "Histórico do mês por residente e relatório pronto para salvar em PDF para a fiscalização",
+        "Anotações que não podem ser alteradas nem apagadas, nem forçando direto no banco",
+        "Perfis de gestor e cuidador com regras de segurança no banco, fotos em pasta privada",
+        "Saída automática depois de 30 minutos sem uso, pensando no computador do plantão"
+      ],
+      stack: "next.js · typescript · supabase (postgres) · vercel",
+      obs: "No ar em diario-cuidado.vercel.app. Código privado: mostro numa chamada."
+    },
     robo: {
       cat: "produto próprio · automação em python",
       titulo: "Robô (agente) de Vagas",
