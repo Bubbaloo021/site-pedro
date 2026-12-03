@@ -17,6 +17,20 @@
       stack: "javascript · google apps script · google sheets · html · css",
       obs: "Este próprio formulário de contato usa o Captador."
     },
+    estudoia: {
+      cat: "app web · ia + login + pwa",
+      titulo: "EstudoIA",
+      texto: "App web que transforma o conteúdo de uma aula em resumo, flashcards ou quiz usando o Google Gemini. A chave da IA fica só no servidor, nunca no navegador.",
+      itens: [
+        "Quiz com nota, explicação de cada resposta e botão para refazer",
+        "Login por e-mail e histórico de estudos salvo na nuvem (Supabase)",
+        "Cada pessoa só vê os próprios estudos (regras de segurança no banco)",
+        "Limite de uso por pessoa e fila de modelos reserva quando a IA está ocupada",
+        "Instala no celular como app (PWA) e mostra uma página própria sem internet"
+      ],
+      stack: "next.js · typescript · gemini · supabase · vercel · pwa",
+      obs: "No ar em estudoia.vercel.app. Código privado: mostro numa chamada."
+    },
     robo: {
       cat: "produto próprio · automação em python",
       titulo: "Robô (agente) de Vagas",
