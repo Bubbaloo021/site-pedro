@@ -23,9 +23,10 @@
       texto: "App web que transforma o conteúdo de uma aula em resumo, flashcards ou quiz usando o Google Gemini. A chave da IA fica só no servidor, nunca no navegador.",
       itens: [
         "Quiz com nota, explicação de cada resposta e botão para refazer",
-        "Login por e-mail e histórico de estudos salvo na nuvem (Supabase)",
+        "Login por e-mail com confirmação e \"esqueci minha senha\", e histórico salvo na nuvem (Supabase)",
         "Cada pessoa só vê os próprios estudos (regras de segurança no banco)",
         "Limite de uso por pessoa e fila de modelos reserva quando a IA está ocupada",
+        "Cabeçalhos de segurança (CSP) e revisão de segurança sem nenhum erro no Supabase",
         "Instala no celular como app (PWA) e mostra uma página própria sem internet"
       ],
       stack: "next.js · typescript · gemini · supabase · vercel · pwa",
