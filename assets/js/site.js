@@ -200,9 +200,23 @@
     campo("obs").textContent = p.obs || "";
     modal.showModal();
   }
-  document.querySelectorAll(".card").forEach((card) => {
+  document.querySelectorAll(".card, .mini").forEach((card) => {
     card.addEventListener("click", () => abrir(card.dataset.projeto));
   });
+
+  // "Todos os projetos": mostra uma linha e abre o resto no "exibir mais"
+  const todos = document.querySelector(".todos");
+  const maisBtn = document.querySelector(".btn-mais");
+  if (todos && maisBtn) {
+    const total = todos.querySelectorAll(".mini").length;
+    maisBtn.hidden = total <= 6;
+    maisBtn.addEventListener("click", () => {
+      const aberto = todos.classList.toggle("aberto");
+      maisBtn.setAttribute("aria-expanded", String(aberto));
+      maisBtn.textContent = aberto ? "exibir menos ▴" : `exibir mais (${total - 6}) ▾`;
+    });
+    if (total > 6) maisBtn.textContent = `exibir mais (${total - 6}) ▾`;
+  }
   modal.querySelector(".fechar").addEventListener("click", () => modal.close());
   modal.addEventListener("click", (e) => { if (e.target === modal) modal.close(); });
 })();
