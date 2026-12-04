@@ -47,6 +47,21 @@
       stack: "next.js · typescript · supabase (postgres) · vercel",
       obs: "No ar em diario-cuidado.vercel.app. Código privado: mostro numa chamada."
     },
+    tempero: {
+      cat: "landing page · editável + pixel",
+      titulo: "Tempero Digital",
+      texto: "Landing page de uma agência de marketing para restaurantes (marca, clientes e números fictícios). O dono troca textos, cases, depoimentos e perguntas num painel em /admin, sem programar, e o site se atualiza sozinho em cerca de um minuto.",
+      itens: [
+        "Painel de edição (Sveltia CMS): cada \"Salvar\" vira uma versão no GitHub e dá para desfazer qualquer mudança",
+        "Se alguém salvar um dado errado (link estranho, WhatsApp com letras), o site antigo continua no ar em vez de quebrar",
+        "Formulário de contato com filtro de spam, que guarda de qual anúncio ou rede o visitante veio (UTM)",
+        "Meta Pixel e Google Analytics só carregam depois que o visitante aceita os cookies (LGPD)",
+        "Lighthouse no celular: 100 em acessibilidade, boas práticas e SEO, e 92 em desempenho",
+        "Cabeçalhos de segurança (CSP) e login do painel com acesso só ao repositório do site"
+      ],
+      stack: "astro · sveltia cms · netlify forms · meta pixel · ga4",
+      obs: "No ar em tempero-digital.netlify.app. Projeto de demonstração: a agência é fictícia. Código privado: mostro numa chamada."
+    },
     robo: {
       cat: "produto próprio · automação em python",
       titulo: "Robô (agente) de Vagas",
