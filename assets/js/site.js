@@ -48,18 +48,19 @@
       obs: "No ar em comanda-q3fo.onrender.com (o painel tem o botão \"Entrar na demonstração\"). Hospedagem grátis: o primeiro acesso pode levar uns 50 segundos. Projeto de demonstração: a lanchonete é fictícia. Código privado: mostro numa chamada."
     },
     diario: {
-      cat: "sistema web · saúde + login + pdf",
+      cat: "sistema web · saúde + gestão + pwa",
       titulo: "Diário de Cuidado",
-      texto: "Prontuário diário para casas de repouso (demonstração com uma casa fictícia). A equipe anota refeições, banho, sono, humor, pressão, fraldas e intercorrências de cada idoso, e cada anotação é carimbada pelo próprio banco com quem anotou e quando.",
+      texto: "Sistema para casas de repouso (demonstração com uma casa fictícia). A equipe anota a rotina e os remédios de cada idoso pelo celular, e o dono tem um painel de gestão com tudo que precisa de atenção no dia, pensado a partir da norma da Anvisa para casas de repouso (RDC 502/2021).",
       itens: [
-        "Painel com as fotos dos residentes e o progresso de cada turno (manhã, tarde e noite)",
-        "Ficha rápida para celular com \"Salvar e ir para o próximo\", busca e quadro de intercorrências do dia",
-        "Histórico do mês por residente e relatório pronto para salvar em PDF para a fiscalização",
-        "Anotações que não podem ser alteradas nem apagadas, nem forçando direto no banco",
-        "Perfis de gestor e cuidador com regras de segurança no banco, fotos em pasta privada",
-        "Saída automática depois de 30 minutos sem uso, pensando no computador do plantão"
+        "Ficha rápida para celular por turno, com \"Salvar e ir para o próximo\", e anotações que não podem ser alteradas nem apagadas",
+        "Remédios do dia por horário, com temporizador que vai do verde ao vermelho e botão que pulsa na hora da dose",
+        "Estoque de remédios por lote e validade, com baixa automática a cada dose dada",
+        "Painel do dono com as pendências do dia: dose atrasada, queda sem notificação, documento vencendo, vacina faltando",
+        "Ocorrências com evento sentinela, família avisada e os 6 indicadores da norma calculados sozinhos, prontos para imprimir",
+        "Documentos da casa com validade e versões, ficha completa do residente com histórico de alterações",
+        "Instala no celular como aplicativo (PWA), com perfis de gestor e cuidador e regras de segurança no banco"
       ],
-      stack: "next.js · typescript · supabase (postgres) · vercel",
+      stack: "next.js · typescript · supabase (postgres) · pwa · vercel",
       obs: "No ar em diario-cuidado.vercel.app. Código privado: mostro numa chamada."
     },
     tempero: {
