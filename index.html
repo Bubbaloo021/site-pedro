@@ -58,7 +58,7 @@
         <a class="btn btn-cheio" href="#contato">quero um orçamento</a>
         <a class="btn btn-vazado" href="#projetos">ver projetos</a>
       </div>
-      <p class="mono faixa"><span>ferramentas</span> html · css · javascript · typescript · next.js · python · django · supabase · google sheets · apps script · git</p>
+      <p class="mono faixa"><span>ferramentas</span> html · css · javascript · typescript · next.js · python · django · postgresql · docker · supabase · google sheets · apps script · git</p>
     </section>
 
     <!-- ===== Projetos ===== -->
@@ -70,6 +70,16 @@
 
       <h3 class="sub-titulo">Projetos em destaque</h3>
       <div class="cards">
+        <article class="card" data-projeto="comanda">
+          <div class="card-img"><img src="assets/img/comanda.png" alt="Quadro da cozinha do Comanda com pedidos em colunas (novos, em preparo, prontos) e um celular mostrando o QR Code do Pix" loading="lazy" width="1280" height="760"></div>
+          <div class="card-corpo">
+            <p class="mono cat">sistema web · pedidos + pix + tempo real</p>
+            <h3>Comanda</h3>
+            <p>Cardápio digital para lanchonete: o cliente pede pelo celular e paga no Pix, e o pedido aparece na hora no quadro da cozinha. Com relatórios de vendas.</p>
+            <div class="card-pe"><span class="status status-uso">no ar</span><button class="mais mono" type="button">ver projeto ❯</button></div>
+          </div>
+        </article>
+
         <article class="card" data-projeto="diario">
           <div class="card-img"><img src="assets/img/diario-cuidado.png" alt="Painel do Diário de Cuidado com o progresso do turno, uma intercorrência destacada em vermelho e os cartões dos residentes" loading="lazy" width="1280" height="760"></div>
           <div class="card-corpo">
@@ -119,20 +129,15 @@
             <div class="card-pe"><span class="status status-uso">no ar</span><button class="mais mono" type="button">ver projeto ❯</button></div>
           </div>
         </article>
-
-        <article class="card" data-projeto="captador">
-          <div class="card-img"><img src="assets/img/captador-contatos.png" alt="Formulário da landing page mostrando a mensagem de agradecimento" loading="lazy" width="1200" height="700"></div>
-          <div class="card-corpo">
-            <p class="mono cat">captação · formulário + planilha + e-mail</p>
-            <h3>Captador de Contatos</h3>
-            <p>Formulário para landing page que agradece o visitante, manda o contato para o e-mail do dono e salva cada um numa Planilha Google.</p>
-            <div class="card-pe"><span class="status status-ok">testado de verdade</span><button class="mais mono" type="button">ver projeto ❯</button></div>
-          </div>
-        </article>
       </div>
 
       <h3 class="sub-titulo" id="t-todos">Todos os projetos</h3>
       <div class="todos" id="todos-projetos">
+        <button class="mini" type="button" data-projeto="comanda">
+          <span class="mini-img"><img src="assets/img/comanda.png" alt="Quadro da cozinha do Comanda com pedidos em colunas (novos, em preparo, prontos) e um celular mostrando o QR Code do Pix" loading="lazy"></span>
+          <span class="mini-titulo">Comanda</span>
+          <span class="mono mini-cat">sistema web · pedidos + pix + tempo real</span>
+        </button>
         <button class="mini" type="button" data-projeto="diario">
           <span class="mini-img"><img src="assets/img/diario-cuidado.png" alt="Painel do Diário de Cuidado com o progresso do turno, uma intercorrência destacada em vermelho e os cartões dos residentes" loading="lazy"></span>
           <span class="mini-titulo">Diário de Cuidado</span>

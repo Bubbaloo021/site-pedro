@@ -32,6 +32,21 @@
       stack: "next.js · typescript · gemini · supabase · vercel · pwa",
       obs: "No ar em estudoia.vercel.app. Código privado: mostro numa chamada."
     },
+    comanda: {
+      cat: "sistema web · pedidos + pix + tempo real",
+      titulo: "Comanda",
+      texto: "Sistema de pedidos para lanchonetes (demonstração com a lanchonete fictícia Brasa & Pão). O cliente abre o cardápio pelo celular, escolhe adicionais, paga no Pix e acompanha o pedido. A cozinha vê tudo chegar ao vivo num quadro, e o dono acompanha as vendas.",
+      itens: [
+        "Quadro da cozinha em tempo real (novos, em preparo, prontos), com aviso sonoro e comanda para impressora térmica",
+        "Pix pelo Mercado Pago com confirmação segura do pagamento (assinatura conferida, aviso repetido não cobra duas vezes)",
+        "O preço é sempre recalculado no servidor: mudar o valor pelo navegador não adianta",
+        "Relatórios de faturamento, ticket médio, horários de pico e mais vendidos, com exportação para planilha",
+        "Entrega por bairro com taxa, pedido mínimo, horário de funcionamento e API documentada",
+        "79 testes automáticos rodando a cada envio de código, e dados do cliente apagados depois de 90 dias (LGPD)"
+      ],
+      stack: "python · django · django rest framework · postgresql · docker · github actions",
+      obs: "No ar em comanda-q3fo.onrender.com (o painel tem o botão \"Entrar na demonstração\"). Hospedagem grátis: o primeiro acesso pode levar uns 50 segundos. Projeto de demonstração: a lanchonete é fictícia. Código privado: mostro numa chamada."
+    },
     diario: {
       cat: "sistema web · saúde + login + pdf",
       titulo: "Diário de Cuidado",
