@@ -112,6 +112,22 @@
       stack: "wordpress · elementor · php · javascript · rest api",
       obs: "No ar em faisca-cursos-demo.vercel.app: abre um WordPress completo no navegador, com o painel, para fazer uma pré-matrícula de teste. Código privado: apresento numa chamada."
     },
+    gastos: {
+      cat: "python · leitura de pdf + gráficos",
+      titulo: "Gastos em Ordem",
+      texto: "Programa para organizar as finanças: a pessoa coloca os PDFs do extrato do banco e da fatura do cartão, o programa separa cada lançamento, ela escolhe a etiqueta (mercado, aluguel, lazer) e o gráfico mostra na hora para onde foi o dinheiro. Demonstração com bancos e valores fictícios.",
+      itens: [
+        "Lê extrato e fatura em PDF, vários de uma vez, inclusive fatura com senha e compras parceladas",
+        "Um leitor para cada banco e um leitor geral que entende os formatos mais comuns",
+        "Aprende as etiquetas: etiquetou a padaria uma vez, as próximas compras já chegam etiquetadas, até de outro banco",
+        "Gráficos por etiqueta e por mês que mudam na hora, com filtro por etiqueta, mês e conta",
+        "Não conta o pagamento da fatura duas vezes e não repete lançamento quando o mesmo PDF entra de novo",
+        "Os dados ficam só no computador da pessoa; exporta para Excel",
+        "39 testes automáticos"
+      ],
+      stack: "python · flask · pdfplumber · sqlite · javascript · chart.js",
+      obs: "No ar em gastos-em-ordem.onrender.com: clique em ver com os PDFs de exemplo (a primeira abertura pode levar uns 40 segundos). Código privado: apresento numa chamada."
+    },
     robo: {
       cat: "produto próprio · automação em python",
       titulo: "Robô de Vagas",
