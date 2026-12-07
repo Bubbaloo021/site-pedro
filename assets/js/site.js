@@ -51,12 +51,16 @@
     diario: {
       cat: "sistema web · saúde + gestão + pwa",
       titulo: "Diário de Cuidado",
-      texto: "Sistema para casas de repouso. A equipe registra pelo celular a rotina e os remédios de cada idoso, e a gestão vê num painel tudo que precisa de atenção no dia. Pensado a partir da norma da Anvisa para casas de repouso (RDC 502/2021). Demonstração com uma casa fictícia.",
+      texto: "Sistema para casas de repouso. A equipe registra pelo celular a rotina, os remédios e os sinais vitais de cada idoso, a gestão vê num painel tudo que precisa de atenção no dia e a família acompanha por um link pessoal. Pensado a partir da norma da Anvisa para casas de repouso (RDC 502/2021). Demonstração com uma casa fictícia.",
       itens: [
         "Ficha rápida por turno, feita para o celular, e registros que não podem ser alterados nem apagados",
         "Remédios do dia por horário, com alerta visual quando a dose está chegando ou atrasada",
         "Estoque de remédios por lote e validade, com baixa automática a cada dose",
         "Painel da gestão com as pendências do dia: dose atrasada, queda sem registro, documento vencendo, vacina faltando",
+        "Escalas de risco de queda e de escara (Morse e Braden) e o Índice de Katz, com a pontuação calculada pelo próprio banco",
+        "Sinais vitais em gráficos de 30 dias (pressão, glicemia, saturação, peso) com alerta quando algo sai da faixa",
+        "Passagem de plantão montada sozinha, com registro de quem leu e assumiu o turno",
+        "Link pessoal para a família acompanhar o dia a dia sem senha, com validade e registro de cada acesso (LGPD)",
         "Ocorrências com aviso à família e os 6 indicadores da norma calculados automaticamente, prontos para imprimir",
         "Documentos da casa com validade e ficha completa de cada residente, com histórico de alterações",
         "Tarefas do dia para cada cuidador, ditado por voz nas anotações e tutorial guiado no primeiro acesso",
