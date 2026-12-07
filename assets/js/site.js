@@ -42,7 +42,8 @@
         "O preço é sempre recalculado no servidor: mudar o valor pelo navegador não adianta",
         "Relatórios de faturamento, ticket médio, horários de pico e mais vendidos, com exportação para planilha",
         "Entrega por bairro com taxa, pedido mínimo, horário de funcionamento e API documentada",
-        "79 testes automáticos rodando a cada envio de código, e dados do cliente apagados depois de 90 dias (LGPD)"
+        "Pronto para entregar: cor do site escolhida no painel e cartaz com QR Code do cardápio para imprimir",
+        "108 testes automáticos rodando a cada envio de código, e dados do cliente apagados depois de 90 dias (LGPD)"
       ],
       stack: "python · django · django rest framework · postgresql · docker · github actions",
       obs: "No ar em comanda-q3fo.onrender.com (o painel tem o botão \"Entrar na demonstração\"). Hospedagem grátis: o primeiro acesso pode levar uns 50 segundos. Projeto de demonstração: a lanchonete é fictícia. Código privado: mostro numa chamada."
@@ -58,6 +59,7 @@
         "Painel do dono com as pendências do dia: dose atrasada, queda sem notificação, documento vencendo, vacina faltando",
         "Ocorrências com evento sentinela, família avisada e os 6 indicadores da norma calculados sozinhos, prontos para imprimir",
         "Documentos da casa com validade e versões, ficha completa do residente com histórico de alterações",
+        "Rotina de cada cuidador com as tarefas do dia, ditado por voz nas anotações e tutorial guiado na primeira vez",
         "Instala no celular como aplicativo (PWA), com perfis de gestor e cuidador e regras de segurança no banco"
       ],
       stack: "next.js · typescript · supabase (postgres) · pwa · vercel",
@@ -77,6 +79,22 @@
       ],
       stack: "astro · sveltia cms · netlify forms · meta pixel · ga4",
       obs: "No ar em tempero-digital.netlify.app. Projeto de demonstração: a agência é fictícia. Código privado: mostro numa chamada."
+    },
+    painel: {
+      cat: "dashboard · vendas + metas + planilha",
+      titulo: "Painel de Vendas",
+      texto: "Dashboard de vendas para o dono e o gerente comercial de uma distribuidora (demonstração com a Distribuidora Serra Azul, fictícia). Lê a planilha do Google ou um arquivo do Excel e responde numa tela: quanto vendemos, quem está batendo a meta, como o mês vai fechar e para quais clientes ligar.",
+      itens: [
+        "Liga direto na planilha do Google (atualiza sozinho a cada 5 minutos) ou abre um CSV do Excel sem enviar nada para servidor",
+        "Faturamento, ticket médio, margem e meta comparados com o mesmo período do ano anterior",
+        "Projeção de fechamento do mês em andamento, com meta proporcional aos dias já trabalhados",
+        "Vendido x meta de cada vendedor e ranking da equipe",
+        "Lista de clientes parados há mais de 45 dias, ordenada por quanto compravam, para a equipe ligar",
+        "Curva ABC de clientes e produtos, filtros que viram link para compartilhar, exportação para Excel e versão para imprimir",
+        "Testes automáticos, proteção contra planilha maliciosa e cabeçalhos de segurança (CSP)"
+      ],
+      stack: "javascript · chart.js · google planilhas · vercel",
+      obs: "No ar em painel-vendas-jet.vercel.app. Dados fictícios. Código privado: mostro numa chamada."
     },
     robo: {
       cat: "produto próprio · automação em python",
