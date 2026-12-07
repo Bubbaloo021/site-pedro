@@ -96,6 +96,22 @@
       stack: "javascript · chart.js · google planilhas · vercel",
       obs: "No ar em painel-vendas-jet.vercel.app. Código privado: apresento numa chamada."
     },
+    faisca: {
+      cat: "wordpress · elementor + pré-matrícula",
+      titulo: "Faísca Cursos",
+      texto: "Site de uma página para escola de cursos, feito em WordPress com Elementor. O aluno faz a pré-matrícula em menos de um minuto, a inscrição fica guardada no painel do WordPress e o WhatsApp da secretaria abre com a mensagem pronta. Demonstração com a escola fictícia Faísca Cursos.",
+      itens: [
+        "Página inteira editável no Elementor: cursos, vídeo, depoimentos, dúvidas frequentes, mapa e formulário",
+        "Plugin próprio de pré-matrícula, sem plugin pago: lista privada no painel com situação de cada aluno (nova, em contato, matriculado, desistiu)",
+        "Filtros por curso e situação, exportação para Excel e versão para imprimir",
+        "Mostra de qual anúncio veio cada inscrição (Instagram, Google, Facebook)",
+        "Bloqueia robôs de spam sem CAPTCHA e não perde inscrição quando a hospedagem usa cache",
+        "LGPD: autorização com link para a política, exportação e exclusão de dados e prazo de guarda",
+        "45 testes automáticos rodando dentro de um WordPress de verdade"
+      ],
+      stack: "wordpress · elementor · php · javascript · rest api",
+      obs: "No ar em faisca-cursos-demo.vercel.app: abre um WordPress completo no navegador, com o painel, para fazer uma pré-matrícula de teste. Código privado: apresento numa chamada."
+    },
     robo: {
       cat: "produto próprio · automação em python",
       titulo: "Robô de Vagas",
