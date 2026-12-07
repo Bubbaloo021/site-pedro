@@ -7,119 +7,120 @@
     captador: {
       cat: "captação · formulário + planilha + e-mail",
       titulo: "Captador de Contatos",
-      texto: "Formulário para qualquer landing page: valida os dados, agradece o visitante, manda o contato para o e-mail do dono e salva cada um numa Planilha Google, sem servidor pago.",
+      texto: "Formulário de contato que pode ser colocado em qualquer site. Cada pessoa que preenche vira uma linha numa planilha do Google e um aviso no e-mail do dono, sem mensalidade e sem servidor para manter.",
       itens: [
-        "Testado de ponta a ponta: o contato enviado pelo site virou linha na planilha e chegou no Gmail",
-        "Guarda a página e a origem de cada visitante (anúncio, Instagram, Google…)",
-        "Proteção contra robôs de spam e contra fórmulas maliciosas na planilha",
-        "5 testes automáticos do código do Google Apps Script"
+        "Confere os dados antes de enviar (e-mail válido, telefone com DDD) e agradece o visitante na hora",
+        "Mostra de onde veio cada contato: anúncio, Instagram, Google ou outra página",
+        "Bloqueia robôs de spam e protege a planilha contra conteúdo malicioso",
+        "Testado de ponta a ponta: o contato enviado pelo site chegou na planilha e no e-mail"
       ],
       stack: "javascript · google apps script · google sheets · html · css",
-      obs: "Este próprio formulário de contato usa o Captador."
+      obs: "Demonstração no ar em lead-capture-demo-one.vercel.app. O formulário de contato deste site também usa o Captador."
     },
     estudoia: {
       cat: "app web · ia + login + pwa",
       titulo: "EstudoIA",
-      texto: "App web que transforma o conteúdo de uma aula em resumo, flashcards ou quiz usando o Google Gemini. A chave da IA fica só no servidor, nunca no navegador.",
+      texto: "Aplicativo de estudos com inteligência artificial. O aluno cola o conteúdo de uma aula e recebe, em segundos, um resumo, cartões de revisão ou um quiz com nota, gerados pelo Gemini, a IA do Google.",
       itens: [
-        "Quiz com nota, explicação de cada resposta e botão para refazer",
-        "Login por e-mail com confirmação e \"esqueci minha senha\", e histórico salvo na nuvem (Supabase)",
-        "Cada pessoa só vê os próprios estudos (regras de segurança no banco)",
-        "Limite de uso por pessoa e fila de modelos reserva quando a IA está ocupada",
-        "Cabeçalhos de segurança (CSP) e revisão de segurança sem nenhum erro no Supabase",
-        "Instala no celular como app (PWA) e mostra uma página própria sem internet"
+        "Quiz com nota, explicação de cada resposta e opção de refazer",
+        "Conta com login, recuperação de senha e histórico de estudos guardado na nuvem",
+        "Cada pessoa vê apenas os próprios estudos",
+        "Limite de uso por pessoa, para controlar o custo da IA",
+        "A chave da IA fica protegida no servidor e nunca aparece para o usuário",
+        "Pode ser instalado no celular como um aplicativo"
       ],
       stack: "next.js · typescript · gemini · supabase · vercel · pwa",
-      obs: "No ar em estudoia.vercel.app. Código privado: mostro numa chamada."
+      obs: "No ar em estudoia.vercel.app. Código privado: apresento numa chamada."
     },
     comanda: {
       cat: "sistema web · pedidos + pix + tempo real",
       titulo: "Comanda",
-      texto: "Sistema de pedidos para lanchonetes (demonstração com a lanchonete fictícia Brasa & Pão). O cliente abre o cardápio pelo celular, escolhe adicionais, paga no Pix e acompanha o pedido. A cozinha vê tudo chegar ao vivo num quadro, e o dono acompanha as vendas.",
+      texto: "Sistema de pedidos para lanchonetes. O cliente abre o cardápio pelo celular, monta o pedido, paga no Pix e acompanha o preparo. A cozinha recebe tudo na hora num quadro, e o dono acompanha as vendas num painel. Demonstração com a lanchonete fictícia Brasa & Pão.",
       itens: [
-        "Quadro da cozinha em tempo real (novos, em preparo, prontos), com aviso sonoro e comanda para impressora térmica",
-        "Pix pelo Mercado Pago com confirmação segura do pagamento (assinatura conferida, aviso repetido não cobra duas vezes)",
-        "O preço é sempre recalculado no servidor: mudar o valor pelo navegador não adianta",
-        "Relatórios de faturamento, ticket médio, horários de pico e mais vendidos, com exportação para planilha",
-        "Entrega por bairro com taxa, pedido mínimo, horário de funcionamento e API documentada",
-        "Pronto para entregar: cor do site escolhida no painel e cartaz com QR Code do cardápio para imprimir",
-        "108 testes automáticos rodando a cada envio de código, e dados do cliente apagados depois de 90 dias (LGPD)"
+        "Quadro da cozinha atualizado ao vivo (novos, em preparo, prontos), com aviso sonoro e impressão da comanda",
+        "Pagamento por Pix pelo Mercado Pago, com confirmação automática e sem cobrança em dobro",
+        "O preço é sempre conferido pelo sistema, então ninguém consegue alterar o valor do pedido",
+        "Relatórios de faturamento, ticket médio, horários de pico e produtos mais vendidos, com exportação para planilha",
+        "Taxa de entrega por bairro, pedido mínimo e horário de funcionamento",
+        "Pronto para cada lanchonete: cor do site escolhida no painel e cartaz com QR Code do cardápio para imprimir",
+        "108 testes automáticos e dados dos clientes apagados após 90 dias, como pede a LGPD"
       ],
       stack: "python · django · django rest framework · postgresql · docker · github actions",
-      obs: "No ar em comanda-q3fo.onrender.com (o painel tem o botão \"Entrar na demonstração\"). Hospedagem grátis: o primeiro acesso pode levar uns 50 segundos. Projeto de demonstração: a lanchonete é fictícia. Código privado: mostro numa chamada."
+      obs: "No ar em comanda-q3fo.onrender.com (o painel tem o botão \"Entrar na demonstração\"). Por ser hospedagem gratuita, o primeiro acesso pode levar cerca de 50 segundos. Código privado: apresento numa chamada."
     },
     diario: {
       cat: "sistema web · saúde + gestão + pwa",
       titulo: "Diário de Cuidado",
-      texto: "Sistema para casas de repouso (demonstração com uma casa fictícia). A equipe anota a rotina e os remédios de cada idoso pelo celular, e o dono tem um painel de gestão com tudo que precisa de atenção no dia, pensado a partir da norma da Anvisa para casas de repouso (RDC 502/2021).",
+      texto: "Sistema para casas de repouso. A equipe registra pelo celular a rotina e os remédios de cada idoso, e a gestão vê num painel tudo que precisa de atenção no dia. Pensado a partir da norma da Anvisa para casas de repouso (RDC 502/2021). Demonstração com uma casa fictícia.",
       itens: [
-        "Ficha rápida para celular por turno, com \"Salvar e ir para o próximo\", e anotações que não podem ser alteradas nem apagadas",
-        "Remédios do dia por horário, com temporizador que vai do verde ao vermelho e botão que pulsa na hora da dose",
-        "Estoque de remédios por lote e validade, com baixa automática a cada dose dada",
-        "Painel do dono com as pendências do dia: dose atrasada, queda sem notificação, documento vencendo, vacina faltando",
-        "Ocorrências com evento sentinela, família avisada e os 6 indicadores da norma calculados sozinhos, prontos para imprimir",
-        "Documentos da casa com validade e versões, ficha completa do residente com histórico de alterações",
-        "Rotina de cada cuidador com as tarefas do dia, ditado por voz nas anotações e tutorial guiado na primeira vez",
-        "Instala no celular como aplicativo (PWA), com perfis de gestor e cuidador e regras de segurança no banco"
+        "Ficha rápida por turno, feita para o celular, e registros que não podem ser alterados nem apagados",
+        "Remédios do dia por horário, com alerta visual quando a dose está chegando ou atrasada",
+        "Estoque de remédios por lote e validade, com baixa automática a cada dose",
+        "Painel da gestão com as pendências do dia: dose atrasada, queda sem registro, documento vencendo, vacina faltando",
+        "Ocorrências com aviso à família e os 6 indicadores da norma calculados automaticamente, prontos para imprimir",
+        "Documentos da casa com validade e ficha completa de cada residente, com histórico de alterações",
+        "Tarefas do dia para cada cuidador, ditado por voz nas anotações e tutorial guiado no primeiro acesso",
+        "Pode ser instalado no celular como um aplicativo, com acesso separado para gestão e cuidadores"
       ],
       stack: "next.js · typescript · supabase (postgres) · pwa · vercel",
-      obs: "No ar em diario-cuidado.vercel.app. Código privado: mostro numa chamada."
+      obs: "No ar em diario-cuidado.vercel.app. Código privado: apresento numa chamada."
     },
     tempero: {
       cat: "landing page · editável + pixel",
       titulo: "Tempero Digital",
-      texto: "Landing page de uma agência de marketing para restaurantes (marca, clientes e números fictícios). O dono troca textos, cases, depoimentos e perguntas num painel em /admin, sem programar, e o site se atualiza sozinho em cerca de um minuto.",
+      texto: "Site de uma agência de marketing para restaurantes que o próprio dono atualiza sozinho. Textos, cases, depoimentos e perguntas frequentes são trocados num painel simples, sem programar, e o site se atualiza em cerca de um minuto. Marca, clientes e números fictícios.",
       itens: [
-        "Painel de edição (Sveltia CMS): cada \"Salvar\" vira uma versão no GitHub e dá para desfazer qualquer mudança",
-        "Se alguém salvar um dado errado (link estranho, WhatsApp com letras), o site antigo continua no ar em vez de quebrar",
-        "Formulário de contato com filtro de spam, que guarda de qual anúncio ou rede o visitante veio (UTM)",
-        "Meta Pixel e Google Analytics só carregam depois que o visitante aceita os cookies (LGPD)",
-        "Lighthouse no celular: 100 em acessibilidade, boas práticas e SEO, e 92 em desempenho",
-        "Cabeçalhos de segurança (CSP) e login do painel com acesso só ao repositório do site"
+        "Painel de edição fácil, com histórico: qualquer mudança pode ser desfeita",
+        "Se alguém salvar uma informação errada, o site continua no ar com a versão anterior",
+        "Formulário de contato com filtro de spam, que mostra de qual anúncio ou rede veio cada contato",
+        "Meta Pixel e Google Analytics só começam a medir depois que o visitante aceita os cookies (LGPD)",
+        "Nota máxima no Google em acessibilidade, boas práticas e SEO, e 92 em velocidade no celular",
+        "Acesso ao painel protegido e limitado ao próprio site"
       ],
       stack: "astro · sveltia cms · netlify forms · meta pixel · ga4",
-      obs: "No ar em tempero-digital.netlify.app. Projeto de demonstração: a agência é fictícia. Código privado: mostro numa chamada."
+      obs: "No ar em tempero-digital.netlify.app. Código privado: apresento numa chamada."
     },
     painel: {
       cat: "dashboard · vendas + metas + planilha",
       titulo: "Painel de Vendas",
-      texto: "Dashboard de vendas para o dono e o gerente comercial de uma distribuidora (demonstração com a Distribuidora Serra Azul, fictícia). Lê a planilha do Google ou um arquivo do Excel e responde numa tela: quanto vendemos, quem está batendo a meta, como o mês vai fechar e para quais clientes ligar.",
+      texto: "Painel de vendas para o dono e o gerente comercial. Lê a planilha da empresa (Google Planilhas ou Excel) e responde numa só tela: quanto vendemos, quem está batendo a meta, como o mês deve fechar e para quais clientes ligar. Demonstração com a distribuidora fictícia Serra Azul.",
       itens: [
-        "Liga direto na planilha do Google (atualiza sozinho a cada 5 minutos) ou abre um CSV do Excel sem enviar nada para servidor",
-        "Faturamento, ticket médio, margem e meta comparados com o mesmo período do ano anterior",
-        "Projeção de fechamento do mês em andamento, com meta proporcional aos dias já trabalhados",
-        "Vendido x meta de cada vendedor e ranking da equipe",
-        "Lista de clientes parados há mais de 45 dias, ordenada por quanto compravam, para a equipe ligar",
-        "Curva ABC de clientes e produtos, filtros que viram link para compartilhar, exportação para Excel e versão para imprimir",
-        "Testes automáticos, proteção contra planilha maliciosa e cabeçalhos de segurança (CSP)"
+        "Conecta direto na planilha do Google e se atualiza sozinho a cada 5 minutos, ou abre um arquivo do Excel",
+        "Faturamento, ticket médio, margem e meta, comparados com o mesmo período do ano anterior",
+        "Previsão de como o mês vai fechar, com a meta proporcional aos dias já trabalhados",
+        "Vendas de cada vendedor contra a meta e ranking da equipe",
+        "Lista de clientes que pararam de comprar há mais de 45 dias, dos maiores para os menores, para a equipe ligar",
+        "Clientes e produtos que mais pesam no faturamento (curva ABC), filtros que viram link para compartilhar, exportação para Excel e versão para imprimir",
+        "Os arquivos abertos no computador não saem do navegador"
       ],
       stack: "javascript · chart.js · google planilhas · vercel",
-      obs: "No ar em painel-vendas-jet.vercel.app. Dados fictícios. Código privado: mostro numa chamada."
+      obs: "No ar em painel-vendas-jet.vercel.app. Código privado: apresento numa chamada."
     },
     robo: {
       cat: "produto próprio · automação em python",
       titulo: "Robô (agente) de Vagas",
-      texto: "Um sistema em Python e Django que lê os e-mails de vagas de freelance, filtra pelo meu nicho, deixa um rascunho de proposta pronto num painel e avisa no Discord com o link exato de cada vaga.",
+      texto: "Automação que uso todos os dias no meu trabalho. Lê os e-mails com vagas de freelance, separa as que combinam com o meu perfil, deixa um rascunho de proposta pronto num painel e me avisa no Discord com o link de cada vaga.",
       itens: [
-        "Lê o Gmail só para leitura, sem apagar nem mover nada",
-        "Separa os e-mails de resumo em uma vaga por linha, cada uma com o link limpo",
+        "Acesso ao e-mail somente para leitura: não apaga nem move nada",
+        "Transforma os e-mails de resumo em uma lista com uma vaga por linha",
         "Painel com os rascunhos para revisar antes de enviar",
         "48 testes automáticos"
       ],
       stack: "python · django · sqlite · imap · discord",
-      obs: "Código privado: mostro funcionando numa chamada."
+      obs: "Código privado: apresento funcionando numa chamada."
     },
     aurora: {
       cat: "site institucional · vitrine",
       titulo: "Aurora Perfumaria",
-      texto: "Site de uma loja de perfumes com apresentação da marca, vitrine de produtos, depoimentos e pedido pelo WhatsApp.",
+      texto: "Site de uma loja de perfumes: apresenta a marca, mostra os produtos numa vitrine e leva o cliente a fazer o pedido pelo WhatsApp. Marca, produtos e preços fictícios.",
       itens: [
-        "Vitrine que vai de 1 a 4 colunas conforme a tela",
-        "Ilustrações em SVG reaproveitáveis, com a cor de cada frasco numa variável",
-        "Menu de celular sem nenhuma linha de JavaScript"
+        "Vitrine que se ajusta ao tamanho da tela, do celular ao computador",
+        "Ilustrações próprias dos frascos, leves e fáceis de trocar de cor",
+        "Página rápida, sem programas extras para carregar",
+        "Aparece com nome, descrição e ícone quando o link é enviado no WhatsApp"
       ],
-      stack: "html · css · svg",
-      obs: "Projeto de demonstração: marca, produtos e preços são fictícios."
+      stack: "html · css · svg · vercel",
+      obs: "No ar em aurora-perfumaria.vercel.app."
     },
     links: {
       cat: "site de ilustrador · links e encomendas",
@@ -138,14 +139,15 @@
     clara: {
       cat: "landing page · conversão",
       titulo: "Clara Menezes Psicologia",
-      texto: "Landing page para atendimento psicológico online com uma única chamada para ação, repetida no topo, no meio e no fim da página.",
+      texto: "Página de apresentação para uma psicóloga que atende online. Tem um único objetivo: fazer o visitante agendar uma conversa pelo WhatsApp. Profissional e dados fictícios.",
       itens: [
-        "Um só objetivo: levar o visitante a chamar no WhatsApp",
-        "Dúvidas frequentes com o elemento nativo do navegador, sem JavaScript",
-        "Abordagem mobile first"
+        "Botão de agendamento no início, no meio e no fim da página",
+        "Textos em linguagem acolhedora, com perguntas frequentes",
+        "Feita primeiro para o celular, de onde vem a maioria dos visitantes",
+        "Página leve e rápida, sem programas extras para carregar"
       ],
-      stack: "html · css",
-      obs: "Projeto de demonstração: a profissional e os dados são fictícios."
+      stack: "html · css · vercel",
+      obs: "No ar em clara-menezes-psicologia.vercel.app."
     }
   };
 
