@@ -98,12 +98,12 @@
     },
     robo: {
       cat: "produto próprio · automação em python",
-      titulo: "Robô (agente) de Vagas",
-      texto: "Automação que uso todos os dias no meu trabalho. Lê os e-mails com vagas de freelance, separa as que combinam com o meu perfil, deixa um rascunho de proposta pronto num painel e me avisa no Discord com o link de cada vaga.",
+      titulo: "Robô de Vagas",
+      texto: "Automação que uso todos os dias no meu trabalho. Lê os e-mails com vagas de freelance, separa as que combinam com o meu perfil, organiza tudo numa lista num painel e me avisa no Discord com o link de cada vaga.",
       itens: [
         "Acesso ao e-mail somente para leitura: não apaga nem move nada",
         "Transforma os e-mails de resumo em uma lista com uma vaga por linha",
-        "Painel com os rascunhos para revisar antes de enviar",
+        "Painel com todas as vagas do dia organizadas numa lista",
         "48 testes automáticos"
       ],
       stack: "python · django · sqlite · imap · discord",
