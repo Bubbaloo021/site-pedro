@@ -17,6 +17,24 @@
       stack: "javascript · google apps script · google sheets · html · css",
       obs: "Demonstração no ar em lead-capture-demo-one.vercel.app. O formulário de contato deste site também usa o Captador."
     },
+    agenda: {
+      cat: "sistema web · agendamento + painel",
+      titulo: "Agenda Online",
+      texto: "Sistema de agendamento para barbearias, salões e consultórios. O cliente escolhe o serviço, o profissional e um horário livre pelo celular, sem ligar nem esperar resposta. A equipe acompanha tudo num painel. Demonstração com a barbearia fictícia Ipê Roxo.",
+      itens: [
+        "Só aparecem horários realmente livres: respeita o expediente de cada profissional, a duração do serviço, o almoço, as folgas e os bloqueios",
+        "Dois clientes nunca ficam com o mesmo horário: o próprio banco de dados recusa, testado com 10 pedidos ao mesmo tempo",
+        "O cliente recebe um link para ver, remarcar ou cancelar sem criar conta, e salva o horário no Google Agenda ou no celular",
+        "Painel com a agenda do dia em colunas por profissional, marcação de atendido ou falta, encaixe e bloqueio de horário",
+        "Lembrete pelo WhatsApp com a mensagem pronta, em um toque",
+        "Números do negócio: clientes do dia, faturamento da semana, taxa de faltas e quanto veio pelo site",
+        "Histórico de cada cliente e exportação para planilha",
+        "O dono muda serviços, preços, duração e o horário de cada profissional sem programador",
+        "Pronto para uso de verdade: painel com senha, banco Postgres, limites contra robôs e dados antigos apagados sozinhos (LGPD); 52 testes automáticos"
+      ],
+      stack: "next.js · react · typescript · postgresql · vercel",
+      obs: "No ar em agenda-online-sage.vercel.app (dá para agendar como cliente e abrir o painel da equipe). Código privado: apresento numa chamada."
+    },
     atendente: {
       cat: "chatbot · ia + whatsapp",
       titulo: "Atendente com IA para WhatsApp",
