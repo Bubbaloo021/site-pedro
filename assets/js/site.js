@@ -17,6 +17,22 @@
       stack: "javascript · google apps script · google sheets · html · css",
       obs: "Demonstração no ar em lead-capture-demo-one.vercel.app. O formulário de contato deste site também usa o Captador."
     },
+    atendente: {
+      cat: "chatbot · ia + whatsapp",
+      titulo: "Atendente com IA para WhatsApp",
+      texto: "Assistente virtual que atende os clientes de uma loja pelo WhatsApp: responde na hora, a qualquer horário, com as informações que a própria loja escreveu, consulta pedidos e passa a conversa para uma pessoa da equipe quando precisa. Demonstração com a loja fictícia Varanda Moda.",
+      itens: [
+        "Responde horário, frete, trocas, pagamento, tamanhos e preços, sem inventar: o que não sabe vai para a equipe",
+        "Consulta o pedido pelo número e devolve a situação, o código de rastreio e a previsão de entrega",
+        "Passa para uma pessoa quando o cliente pede atendente ou reclama, e fora do expediente avisa quando a equipe volta",
+        "Painel da loja com as conversas, quanto foi resolvido sem ajuda e resposta como atendente",
+        "O dono muda o que a assistente sabe num campo de texto, sem programador",
+        "Ligação pronta com a API oficial do WhatsApp (Meta), sem aplicativo pirata e sem risco de bloqueio do número",
+        "Se a IA ficar fora do ar, continua respondendo pelas informações da loja"
+      ],
+      stack: "next.js · typescript · gemini · whatsapp cloud api · vercel",
+      obs: "No ar em atendente-whatsapp-tau.vercel.app (dá para conversar como cliente e abrir o painel da loja). Código privado: apresento numa chamada."
+    },
     estudoia: {
       cat: "app web · ia + login + pwa",
       titulo: "EstudoIA",
