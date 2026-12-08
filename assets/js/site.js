@@ -25,12 +25,14 @@
         "Responde horário, frete, trocas, pagamento, tamanhos e preços, sem inventar: o que não sabe vai para a equipe",
         "Consulta o pedido pelo número e devolve a situação, o código de rastreio e a previsão de entrega",
         "Passa para uma pessoa quando o cliente pede atendente ou reclama, e fora do expediente avisa quando a equipe volta",
-        "Painel da loja com as conversas, quanto foi resolvido sem ajuda e resposta como atendente",
+        "Painel da loja com as conversas, quanto foi resolvido sem ajuda e resposta como atendente (a IA fica quieta enquanto a equipe atende)",
         "O dono muda o que a assistente sabe num campo de texto, sem programador",
         "Ligação pronta com a API oficial do WhatsApp (Meta), sem aplicativo pirata e sem risco de bloqueio do número",
+        "Quem escreve em partes recebe uma resposta só, sem repetição nem fora de ordem",
+        "Pronto para loja de verdade: painel com senha, conversas guardadas em banco Postgres, resposta da equipe saindo pelo WhatsApp e conversas antigas apagadas sozinhas (LGPD)",
         "Se a IA ficar fora do ar, continua respondendo pelas informações da loja"
       ],
-      stack: "next.js · typescript · gemini · whatsapp cloud api · vercel",
+      stack: "next.js · typescript · gemini · postgres · whatsapp cloud api · vercel",
       obs: "No ar em atendente-whatsapp-tau.vercel.app (dá para conversar como cliente e abrir o painel da loja). Código privado: apresento numa chamada."
     },
     estudoia: {
