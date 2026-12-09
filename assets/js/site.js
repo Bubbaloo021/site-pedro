@@ -168,6 +168,39 @@
       stack: "python · flask · pdfplumber · sqlite · javascript · chart.js",
       obs: "No ar em gastos-em-ordem.onrender.com: clique em ver com os PDFs de exemplo (a primeira abertura pode levar uns 40 segundos). Código privado: apresento numa chamada."
     },
+    care: {
+      cat: "sistema web · saúde + gestão · em inglês",
+      titulo: "Care Journal",
+      texto: "Versão em inglês do Diário de Cuidado, feita para casas de repouso de fora do Brasil. Mantém o mesmo rigor (registros que não podem ser alterados e regras guardadas no próprio banco de dados), mas sem depender da lei brasileira: a quantidade de cuidadores por turno e o que conta como ocorrência grave viram configurações. Demonstração com a casa fictícia Maple Grove Care Home.",
+      itens: [
+        "Tudo em inglês, com medidas americanas (°F, libras, onças) ou métricas trocando uma configuração",
+        "Horário da casa num fuso só (Nova York na demonstração), inclusive na troca de horário de verão",
+        "Ficha rápida por turno no celular, remédios por horário com estoque por lote e validade",
+        "Escalas de risco de queda, de escara e Índice de Katz, sinais vitais em gráficos e alerta de perda de peso",
+        "Passagem de plantão, rotina de cada cuidador, ocorrências e 8 indicadores de qualidade por mês",
+        "Portal da família por link pessoal, sem senha, que mostra só o dia a dia e registra cada visita",
+        "Relatório do mês pronto para imprimir e QR Code na porta do quarto",
+        "Pode ser instalado no celular como um aplicativo; 16 testes automáticos"
+      ],
+      stack: "next.js · typescript · supabase (postgres) · pwa · vercel",
+      obs: "No ar em care-journal-tawny.vercel.app (entrada com login; mostro o sistema por dentro numa chamada). Código privado."
+    },
+    planilha: {
+      cat: "python · automação de planilhas + relatórios",
+      titulo: "Planilha Pronta",
+      texto: "Automação para quem recebe planilhas bagunçadas toda semana. A pessoa envia o Excel, o CSV ou o link do Google Sheets e recebe, de uma vez, a planilha limpa, uma planilha gerencial com fórmulas, um relatório em PDF, uma apresentação em PowerPoint e um painel interativo, todos com os mesmos números. Funciona em português e em inglês. Demonstração com as padarias fictícias Trigo Fino e Copper Kettle.",
+      itens: [
+        "Lê Excel com várias abas, CSV no padrão brasileiro ou americano e links do Google Sheets",
+        "Acha o cabeçalho sozinho, entende colunas em português ou inglês, corrige datas, valores e nomes e tira linhas repetidas",
+        "Planilha gerencial com fórmulas de verdade, metas e gráficos que se atualizam quando entram dados novos",
+        "Relatório em PDF e apresentação com gráficos editáveis, prontos para a reunião",
+        "Painel que abre em qualquer navegador, sem internet, com filtros por período, loja e produto",
+        "Cada cliente ganha uma receita com as regras dele, que também pode rodar sozinha todo dia ou toda semana",
+        "Os arquivos enviados são apagados do servidor em até 1 hora; 62 testes automáticos"
+      ],
+      stack: "python · pandas · openpyxl · fpdf2 · python-pptx · matplotlib · flask · render",
+      obs: "No ar em planilha-pronta.onrender.com: clique em Usar dados de exemplo e baixe os 5 arquivos (a primeira abertura pode levar cerca de 1 minuto). Código privado: apresento numa chamada."
+    },
     robo: {
       cat: "produto próprio · automação em python",
       titulo: "Robô de Vagas",
