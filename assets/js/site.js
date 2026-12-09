@@ -1,4 +1,4 @@
-/* site.js — menu do celular, ano do rodapé e janela de detalhes dos projetos. */
+/* site.js: idioma (português ou inglês), menu do celular, ano do rodapé e janela de detalhes dos projetos. */
 (function () {
   "use strict";
 
@@ -256,6 +256,83 @@
     }
   };
 
+  // ---------- Idioma ----------
+  // Ordem: ?lang=en|pt no endereço, a escolha salva neste navegador e, por fim, o idioma do navegador
+  // (português abre em português; qualquer outro, em inglês). Os textos em inglês ficam no en.js.
+  const CHAVE_IDIOMA = "site-pedro-idioma";
+  const EN = window.SITE_EN;
+  function detectarIdioma() {
+    const pedido = new URLSearchParams(location.search).get("lang");
+    if (pedido === "pt" || pedido === "en") return pedido;
+    try {
+      const salvo = localStorage.getItem(CHAVE_IDIOMA);
+      if (salvo === "pt" || salvo === "en") return salvo;
+    } catch (e) { /* sem localStorage: segue para o idioma do navegador */ }
+    const langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+    return langs.some((l) => /^pt/i.test(l)) ? "pt" : "en";
+  }
+  const LANG = EN ? detectarIdioma() : "pt";
+  const ingles = LANG === "en";
+  const PROJ = ingles ? EN.projetos : PROJETOS;
+
+  function aplicarIngles() {
+    document.documentElement.lang = "en";
+    document.title = EN.titulo;
+    const meta = (sel, valor) => { const m = document.querySelector(sel); if (m) m.setAttribute("content", valor); };
+    meta('meta[name="description"]', EN.descricao);
+    meta('meta[property="og:title"]', EN.titulo);
+    meta('meta[property="og:description"]', EN.ogDescricao);
+    // Os textos com HTML (data-i18n-html) vêm só do en.js, escrito por mim; nunca de quem visita.
+    document.querySelectorAll("[data-i18n]").forEach((e) => { const t = EN.textos[e.dataset.i18n]; if (t) e.textContent = t; });
+    document.querySelectorAll("[data-i18n-html]").forEach((e) => { const t = EN.textos[e.dataset.i18nHtml]; if (t) e.innerHTML = t; });
+    document.querySelector(".skip").textContent = EN.aria.skip;
+    document.querySelector("[data-slot]").setAttribute("aria-label", EN.aria.slot);
+    const alav = document.querySelector(".alavanca");
+    alav.setAttribute("aria-label", EN.aria.alavanca);
+    alav.title = EN.aria.alavancaTitle;
+    document.querySelector(".menu-btn").setAttribute("aria-label", EN.aria.menuAbrir);
+    document.getElementById("menu").setAttribute("aria-label", EN.aria.nav);
+    document.querySelector(".modal .fechar").setAttribute("aria-label", EN.aria.fechar);
+    document.getElementById("phone").placeholder = EN.placeholders.phone;
+    // Cards: título, categoria, resumo e descrição da imagem vêm dos dados do projeto
+    document.querySelectorAll(".card").forEach((card) => {
+      const p = PROJ[card.dataset.projeto];
+      if (!p) return;
+      card.querySelector(".cat").textContent = p.cat;
+      card.querySelector("h3").textContent = p.titulo;
+      if (p.resumo) card.querySelector(".card-corpo > p:not(.cat)").textContent = p.resumo;
+      if (p.alt) card.querySelector("img").alt = p.alt;
+      card.querySelectorAll(".status-uso").forEach((s) => { s.textContent = EN.js.status; });
+      card.querySelector(".mais").textContent = EN.js.ver;
+    });
+    document.querySelectorAll(".mini").forEach((mini) => {
+      const p = PROJ[mini.dataset.projeto];
+      if (!p) return;
+      mini.querySelector(".mini-titulo").textContent = p.titulo;
+      mini.querySelector(".mini-cat").textContent = p.cat;
+      if (p.alt) mini.querySelector("img").alt = p.alt;
+    });
+  }
+  if (ingles) aplicarIngles();
+
+  // Botão EN/PT: guarda a escolha e recarrega a página no outro idioma, no mesmo ponto (#).
+  const botaoIdioma = document.querySelector(".idioma");
+  if (botaoIdioma) {
+    if (!EN) botaoIdioma.hidden = true;
+    if (ingles) {
+      botaoIdioma.textContent = "PT";
+      botaoIdioma.lang = "pt";
+      botaoIdioma.title = "Português";
+      botaoIdioma.setAttribute("aria-label", EN.aria.idioma);
+    }
+    botaoIdioma.addEventListener("click", () => {
+      try { localStorage.setItem(CHAVE_IDIOMA, ingles ? "pt" : "en"); } catch (e) { /* vale só nesta visita */ }
+      const url = new URL(location.href);
+      url.searchParams.delete("lang");
+      location.replace(url.href);
+    });
+  }
+
   // Roleta de cassino: cada rolo gira e para numa letra, da esquerda para a direita.
   const slot = document.querySelector("[data-slot]");
   const alavanca = document.querySelector(".alavanca");
@@ -330,7 +407,8 @@
   botao.addEventListener("click", () => {
     const aberto = menu.classList.toggle("aberto");
     botao.setAttribute("aria-expanded", String(aberto));
-    botao.setAttribute("aria-label", aberto ? "Fechar menu" : "Abrir menu");
+    const rotulo = ingles ? [EN.aria.menuFechar, EN.aria.menuAbrir] : ["Fechar menu", "Abrir menu"];
+    botao.setAttribute("aria-label", aberto ? rotulo[0] : rotulo[1]);
   });
   menu.addEventListener("click", (e) => {
     if (e.target.closest("a")) {
@@ -346,7 +424,7 @@
   const modal = document.querySelector(".modal");
   const campo = (nome) => modal.querySelector(`[data-m="${nome}"]`);
   function abrir(id) {
-    const p = PROJETOS[id];
+    const p = PROJ[id];
     if (!p) return;
     campo("cat").textContent = p.cat;
     campo("titulo").textContent = p.titulo;
@@ -365,13 +443,15 @@
   const maisBtn = document.querySelector(".btn-mais");
   if (todos && maisBtn) {
     const total = todos.querySelectorAll(".mini").length;
+    const textoMais = ingles ? EN.js.mais : (n) => `exibir mais (${n}) ▾`;
+    const textoMenos = ingles ? EN.js.menos : "exibir menos ▴";
     maisBtn.hidden = total <= 6;
     maisBtn.addEventListener("click", () => {
       const aberto = todos.classList.toggle("aberto");
       maisBtn.setAttribute("aria-expanded", String(aberto));
-      maisBtn.textContent = aberto ? "exibir menos ▴" : `exibir mais (${total - 6}) ▾`;
+      maisBtn.textContent = aberto ? textoMenos : textoMais(total - 6);
     });
-    if (total > 6) maisBtn.textContent = `exibir mais (${total - 6}) ▾`;
+    if (total > 6) maisBtn.textContent = textoMais(total - 6);
   }
   modal.querySelector(".fechar").addEventListener("click", () => modal.close());
   modal.addEventListener("click", (e) => { if (e.target === modal) modal.close(); });

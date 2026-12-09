@@ -71,6 +71,12 @@ p { margin: 0 0 1em; }
 #menu a:not(.btn) { color: var(--suave); text-decoration: none; font: 500 .88rem var(--mono); }
 #menu a:not(.btn):hover { color: var(--texto); }
 #menu .btn { padding: 10px 16px; }
+.idioma {
+  min-width: 44px; min-height: 36px; padding: 6px 10px; cursor: pointer; font: 600 .82rem var(--mono); letter-spacing: .06em;
+  color: var(--texto); background: none; border: 1px solid var(--linha); border-radius: 4px;
+}
+.idioma:hover { border-color: var(--roxo); color: var(--roxo-claro); }
+.idioma:focus-visible { outline: 2px solid var(--roxo); outline-offset: 2px; }
 .menu-btn { display: none; }
 
 /* ===== Roleta (BUBBA), no topo no lugar da logo ===== */
@@ -302,6 +308,7 @@ p { margin: 0 0 1em; }
   #menu.aberto { display: flex; }
   #menu a:not(.btn) { padding: 14px 0; border-bottom: 1px solid var(--linha); font-size: 1rem; }
   #menu .btn { margin-top: 14px; padding: 14px; }
+  #menu .idioma { margin-top: 14px; align-self: flex-start; padding: 10px 16px; }
 }
 @media (max-width: 760px) {
   .hero { padding: 40px 0 40px; }

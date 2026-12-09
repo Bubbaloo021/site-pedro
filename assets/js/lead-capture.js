@@ -16,6 +16,9 @@
 (function () {
   "use strict";
 
+  // Messages follow the page language (site.js switches <html lang> to "en" for English visitors).
+  const EN = () => document.documentElement.lang.toLowerCase().startsWith("en");
+
   const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
   // Keeps digits and a leading "+". Accepts 8 to 15 digits (international format).
@@ -27,10 +30,10 @@
 
   function validate(data) {
     const errors = {};
-    if (data.name.trim().length < 2) errors.name = "Escreva o seu nome.";
-    if (!EMAIL_RE.test(data.email.trim())) errors.email = "Escreva um e-mail válido.";
+    if (data.name.trim().length < 2) errors.name = (EN() ? "Please enter your name." : "Escreva o seu nome.");
+    if (!EMAIL_RE.test(data.email.trim())) errors.email = (EN() ? "Please enter a valid email." : "Escreva um e-mail válido.");
     const digits = cleanPhone(data.phone).replace("+", "");
-    if (digits.length < 8 || digits.length > 15) errors.phone = "Escreva um telefone com DDD.";
+    if (digits.length < 8 || digits.length > 15) errors.phone = (EN() ? "Please enter a phone number with area code." : "Escreva um telefone com DDD.");
     return errors;
   }
 
@@ -72,7 +75,7 @@
       const errors = validate(data);
       // Outros campos obrigatórios do formulário (ex.: mensagem)
       form.querySelectorAll("[required]").forEach((el) => {
-        if (!["name", "email", "phone"].includes(el.name) && !el.value.trim()) errors[el.name] = "Este campo é obrigatório.";
+        if (!["name", "email", "phone"].includes(el.name) && !el.value.trim()) errors[el.name] = (EN() ? "This field is required." : "Este campo é obrigatório.");
       });
       showErrors(form, errors);
       if (Object.keys(errors).length) return;
@@ -114,7 +117,7 @@
         }
         form.dispatchEvent(new CustomEvent("lead:sent", { detail: lead, bubbles: true }));
       } catch (err) {
-        if (status) status.textContent = "Não consegui enviar. Confira a sua internet e tente de novo.";
+        if (status) status.textContent = (EN() ? "Couldn't send it. Check your connection and try again." : "Não consegui enviar. Confira a sua internet e tente de novo.");
         button.disabled = false;
         button.textContent = label;
       }
